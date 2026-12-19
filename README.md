@@ -1,5 +1,7 @@
 # Cloudwalk Software Engineering Test
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 - [Specification](https://gist.github.com/cloudwalk-tests/704a555a0fe475ae0284ad9088e203f1)
 
 ## Author
